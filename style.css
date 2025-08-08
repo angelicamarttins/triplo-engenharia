@@ -219,7 +219,7 @@
 
 @media (min-width: 901px) {
   .navbar_list {
-    display: flex; /* Mostra o menu em desktop */
+    display: flex;
     position: absolute;
     left: 55%;
     width: 48%;
@@ -516,82 +516,73 @@
   }
 }
 
-.faq-container {
+.faq_container {
+  width: 95%;
   max-width: 800px;
   margin: 0 auto;
 }
 
-.faq-item {
-  border-bottom: 1px solid #e5e5e5;
+.faq_item {
+  border-bottom: 1px solid var(--border-gray);
   transition: all 0.3s ease;
 }
 
-.faq-item:last-child {
-  border-bottom: 1px solid #e5e5e5;
+.faq_item:last-child {
+  border-bottom: 1px solid var(--border-gray);
 }
 
-.faq-item.active {
+.faq_item.active {
   border-bottom: none;
 }
 
-.faq-question {
+.faq_question {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px 0;
+  padding: 1.25rem 0;
   cursor: pointer;
   background: transparent;
   transition: background-color 0.2s ease;
   user-select: none;
+  font-size: 1.25rem;
+  color: var(--green);
 }
 
-.faq-question:hover {
+.faq_question:hover {
   background-color: var(--gray-light);
 }
 
-.faq-question-text {
-  font-size: 16px;
-  font-weight: 500;
-  color: #333;
-  margin-right: 16px;
+.faq_question_text {
+  margin-right: 1rem;
   line-height: 1.4;
 }
 
-.faq-chevron {
-  width: 20px;
-  height: 20px;
+.faq_chevron {
   transition: transform 0.3s ease;
-  flex-shrink: 0;
 }
 
-.faq-item.active .faq-chevron {
+.faq_item.active .faq_chevron {
   transform: rotate(180deg);
 }
 
-.faq-answer {
+.faq_answer {
   max-height: 0;
   overflow: hidden;
   transition: max-height 0.3s ease-out, padding 0.3s ease-out;
-  background: #f8f9fa;
 }
 
-.faq-item.active .faq-answer {
+.faq_item.active .faq_answer {
   max-height: 200px;
-  padding: 20px 24px;
+  padding: 1rem .5rem;
 }
 
-.faq-answer-text {
-  font-size: 14px;
-  color: #666;
+.faq_answer_text {
+  font-size: 1rem;
+  color: var(--gray);
   line-height: 1.6;
 }
 
-/* Estilo para quando o item está ativo */
-.faq-item.active {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-}
-
-.faq-item.active + .faq-item {
+.faq_item.active + .faq_item {
   border-top: none;
 }
 
