@@ -36,20 +36,26 @@
   </head>
   <body>
     <nav class="navbar">
-      <div class="navbar_title">
-        <a href="./index.html" class="navbar_company">
+      <div class="company_title">
+        <a href="./index.html" class="company_link">
           <span class="icon-company"></span>
           <p class="hedvig_letters_serif_regular">Triplo Engenharia</p>
         </a>
       </div>
       <ul class="navbar_list">
-        <li><a href="#" class="navbar_item inter_medium">Importância</a></li>
-        <li><a class="navbar_item inter_medium" href="#">Etapas</a></li>
         <li>
-          <a class="navbar_item inter_medium" href="#">Perguntas Frequentes</a>
+          <a href="#purpose" class="navbar_item inter_medium">Importância</a>
+        </li>
+        <li><a class="navbar_item inter_medium" href="#steps">Etapas</a></li>
+        <li>
+          <a class="navbar_item inter_medium" href="#faq"
+            >Perguntas Frequentes</a
+          >
         </li>
         <li>
-          <a class="navbar_item inter_medium" href="#">Responsável Técnico</a>
+          <a class="navbar_item inter_medium" href="#technical_manager"
+            >Responsável Técnico</a
+          >
         </li>
       </ul>
     </nav>
@@ -82,7 +88,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section id="purpose" class="section">
         <div class="section_header">
           <span class="icon_section_bullet_point"></span>
           <h1 class="section_text inter_semibold">Importância</h1>
@@ -135,7 +141,7 @@
         </div>
       </section>
 
-      <section class="section steps">
+      <section id="steps" class="section steps">
         <div class="section_header">
           <span class="icon_section_bullet_point"></span>
           <h1 class="section_text inter_semibold">Etapas</h1>
@@ -147,7 +153,7 @@
           <div class="timeline-item">
             <img
               src="./assets/step-1.jpg"
-              alt="Conversa conosco"
+              alt="Converse conosco"
               class="timeline-image"
             />
             <div class="timeline-content">
@@ -229,7 +235,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section id="faq" class="section">
         <div class="section_header">
           <span class="icon_section_bullet_point"></span>
           <h1 class="section_text inter_semibold">Dúvidas Frequentes</h1>
@@ -237,8 +243,7 @@
         <h2 class="section_title hedvig_letters_serif_regular">
           Suas principais dúvidas respondidas
         </h2>
-
-        <div class="faq-container">
+        <div class="faq_container">
           <div class="faq-item">
             <div class="faq-question" onclick="toggleFAQ(this)">
               <span class="faq-question-text">O que é uma ART?</span>
@@ -254,49 +259,50 @@
               </div>
             </div>
           </div>
+        </div>
 
-          <div class="faq-item">
-            <div class="faq-question" onclick="toggleFAQ(this)">
-              <span class="faq-question-text"
-                >Qual é o prazo de validade de uma ART?</span
-              >
-              <span class="icon_chevron faq-chevron"></span>
-            </div>
-            <div class="faq-answer">
-              <div class="faq-answer-text">
-                A ART não possui prazo de validade fixo. Sua vigência está
-                diretamente relacionada ao período de execução da obra ou
-                serviço para o qual foi emitida. Uma vez concluída a obra, a
-                responsabilidade técnica permanece conforme estabelecido no
-                Código Civil.
-              </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <span class="faq-question-text"
+              >Qual é o prazo de validade de uma ART?</span
+            >
+            <span class="icon_chevron faq-chevron"></span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-text">
+              A ART não possui prazo de validade fixo. Sua vigência está
+              diretamente relacionada ao período de execução da obra ou serviço
+              para o qual foi emitida. Uma vez concluída a obra, a
+              responsabilidade técnica permanece conforme estabelecido no Código
+              Civil.
             </div>
           </div>
+        </div>
 
-          <div class="faq-item">
-            <div class="faq-question" onclick="toggleFAQ(this)">
-              <span class="faq-question-text"
-                >Há diferença entre ART, laudo e RRT?</span
-              >
-              <span class="icon_chevron faq-chevron"></span>
-            </div>
-            <div class="faq-answer">
-              <div class="faq-answer-text">
-                Sim, são documentos diferentes. A ART é do CREA, o RRT é do CAU
-                (arquitetos) e o laudo é um documento técnico específico que
-                avalia condições de uma estrutura ou equipamento. Cada um tem
-                sua finalidade e órgão regulamentador específico.
-              </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <span class="faq-question-text"
+              >Há diferença entre ART, laudo e RRT?</span
+            >
+            <span class="icon_chevron faq-chevron"></span>
+          </div>
+          <div class="faq-answer">
+            <div class="faq-answer-text">
+              Sim, são documentos diferentes. A ART é do CREA, o RRT é do CAU
+              (arquitetos) e o laudo é um documento técnico específico que
+              avalia condições de uma estrutura ou equipamento. Cada um tem sua
+              finalidade e órgão regulamentador específico.
             </div>
           </div>
+        </div>
 
-          <div class="faq-item">
-            <div class="faq-question" onclick="toggleFAQ(this)">
-              <span class="faq-question-text"
-                >Por que, mesmo não sendo lei, é necessário seguir a NBR
-                16.280/2015?</span
-              >
-              <span class="icon_chevron faq-chevron"></span>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFAQ(this)">
+            <span class="faq-question-text"
+              >Por que, mesmo não sendo lei, é necessário seguir a NBR
+              16.280/2015?</span
+            >
+            <span class="icon_chevron faq-chevron"></span>
             <div class="faq-answer">
               <div class="faq-answer-text">
                 Embora não seja lei, a NBR 16.280/2015 é referenciada por muitas
@@ -310,14 +316,84 @@
         </div>
       </section>
 
-      <section class="section technical_manager">
+      <section id="technical_manager" class="section technical_manager">
         <div class="section_header">
           <span class="icon_section_bullet_point"></span>
           <h1 class="section_text inter_semibold">Responsável Técnico</h1>
         </div>
+        <div class="technical_manager_content">
+          <p class="inter_regular">Adriana</p>
+          <p class="inter_regular">Engenheira Civil</p>
+          <p class="inter_regular">CREA: 123456789</p>
+          <a
+            class="whatsapp-contact"
+            href="https://wa.me/5511991251889?text=Olá!%20Quero%20saber%20mais%20sobre%20os%20cursos."
+            target="_blank"
+            rel="noopener"
+          >
+            <p class="inter_semibold">(11) 95221-9666</p>
+            <img
+              src="./assets/whatsapp-svgrepo-com.svg"
+              height="20px"
+              width="20px"
+            />
+          </a>
+        </div>
       </section>
     </main>
-    <footer class="footer"></footer>
+
+    <footer class="footer">
+      <div class="company_title">
+        <a href="./index.html" class="company_link">
+          <span class="icon-company"></span>
+          <p class="hedvig_letters_serif_regular">Triplo Engenharia</p>
+        </a>
+      </div>
+      <div class="footer_content">
+        <div class="footer_content_service">
+          <ul>
+            <li class="footer_content_service_list_item inter_medium">
+              <a href="#purpose">Importância</a>
+            </li>
+            <li class="footer_content_service_list_item inter_medium">
+              <a href="#steps">Etapas</a>
+            </li>
+            <li class="footer_content_service_list_item inter_medium">
+              <a href="#faq">Perguntas Frequentes</a>
+            </li>
+            <li class="footer_content_service_list_item inter_medium">
+              <a href="#technical_manager">Responsável Técnico</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer_content_contact">
+          <ul>
+            <li class="footer_content_service_list_item inter_medium">
+              <a
+                href="mailto:triploengenharia@gmail.com?subject=Solicitar%20ART&body=Olá,%20quero%20fazer%20um%20orçamento%20de%20uma%20ART."
+                class="inter_medium"
+                >triploengenharia@gmail.com</a
+              >
+            </li>
+            <li class="footer_content_service_list_item">
+              <a
+                class="whatsapp-contact"
+                href="https://wa.me/5511991251889?text=Olá!%20Quero%20fazer%20um%20orçamento%20de%20uma%20ART."
+                target="_blank"
+                rel="noopener"
+              >
+                <p class="inter_semibold">(11) 95221-9666</p>
+                <img
+                  src="./assets/whatsapp-svgrepo-com.svg"
+                  height="20px"
+                  width="20px"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
 
     <script>
       function toggleFAQ(element) {

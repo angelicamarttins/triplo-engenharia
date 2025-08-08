@@ -144,6 +144,15 @@
   flex-shrink: 0;
 }
 
+.whatsapp-contact {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  max-width: fit-content;
+  color: var(--green) !important;
+}
+
 .section {
   display: flex;
   justify-content: center;
@@ -179,6 +188,21 @@
   }
 }
 
+.company_title {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.company_link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.375rem;
+  color: var(--black);
+  gap: 0.5rem;
+}
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -189,23 +213,8 @@
   width: 100%;
 }
 
-.navbar_title {
-  display: flex;
-  align-items: center;
-  flex: 1;
-}
-
 .navbar_list {
   display: none;
-}
-
-.navbar_company {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 1.375rem;
-  color: var(--black);
-  gap: 0.5rem;
 }
 
 @media (min-width: 901px) {
@@ -346,7 +355,6 @@
 .purpose_banner_regulamentation_text {
   color: var(--gray);
   line-height: 1.4rem;
-  text-align: justify;
 }
 
 .purpose_banner_services {
@@ -590,8 +598,55 @@
 .technical_manager {
   width: 100%;
   background-color: var(--gray-light);
+  padding-bottom: 2rem;
+}
+
+.technical_manager_content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 0.2rem;
+  width: 100%;
+  font-size: 1.05rem;
+  color: var(--gray);
 }
 
 .footer {
-  height: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 2rem 0;
+}
+
+.footer_content {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.footer_content_service_list_item {
+  padding: 0.4rem 0;
+}
+
+.footer_content_service_list_item a {
+  color: var(--gray);
+}
+
+@media (min-width: 901px) {
+  .footer {
+    margin: 0 auto;
+    max-width: 900px;
+    flex-direction: row;
+    padding: 3rem 1rem;
+    align-items: baseline;
+  }
+
+  .footer_content {
+    flex-direction: row;
+  }
 }
