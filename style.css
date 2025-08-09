@@ -208,6 +208,13 @@
 }
 
 .navbar {
+  position: fixed;
+  background-color: var(--white);
+  width: 100%;
+  z-index: 3;
+}
+
+.navbar_content {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -220,7 +227,6 @@
 }
 
 .navbar_list {
-  /* border: 1px solid red; */
   display: none;
 }
 
@@ -246,6 +252,7 @@
   align-items: center;
   flex-direction: column;
   gap: 2rem;
+  padding-top: 10vh;
 }
 
 .whatsapp_fixed_icon {
@@ -491,7 +498,7 @@
   position: absolute;
   left: 30px;
   top: 20px;
-  z-index: 2;
+  z-index: 1;
 }
 
 @media (min-width: 901px) {
