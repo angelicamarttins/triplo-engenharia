@@ -153,6 +153,10 @@
   color: var(--green) !important;
 }
 
+.whatsapp-contact:hover  {
+  color: var(--gray) !important;
+}
+
 .section {
   display: flex;
   justify-content: center;
@@ -249,6 +253,14 @@
     bottom: 5%; 
     right: 5%;
     z-index: 1;
+    display: block;
+}
+
+@media (min-width: 1281px) {
+  .whatsapp_fixed_icon {
+    display: block;
+    right: calc((100% - 1200px) / 2 - 30px);
+  }
 }
 
 .banner {
@@ -636,6 +648,10 @@
 
 .footer_content_service_list_item a {
   color: var(--gray);
+}
+
+.footer_content_service_email:hover {
+  color: var(--green);
 }
 
 @media (min-width: 901px) {
