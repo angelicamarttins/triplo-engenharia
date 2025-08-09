@@ -207,13 +207,16 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 2rem;
   position: relative;
   height: 10vh;
   width: 100%;
+  max-width: 950px;
+  padding: 0 2rem;
+  margin: 0 auto;
 }
 
 .navbar_list {
+  /* border: 1px solid red; */
   display: none;
 }
 
@@ -221,8 +224,8 @@
   .navbar_list {
     display: flex;
     position: absolute;
-    left: 55%;
-    width: 48%;
+    left: 75%;
+    width: 65%;
     transform: translateX(-50%);
     gap: 1rem;
     margin: 0;
@@ -243,8 +246,6 @@
 
 .whatsapp_fixed_icon {
     position: fixed;
-    width: 60px;
-    height: 60px;
     bottom: 5%; 
     right: 5%;
     z-index: 1;
