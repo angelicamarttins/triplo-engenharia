@@ -38,27 +38,27 @@
     <nav class="navbar">
       <div class="navbar_content">
         <div class="company_title">
-        <a href="./index.html" class="company_link">
-          <span class="icon-company"></span>
-          <p class="hedvig_letters_serif_regular">Triplo Engenharia</p>
-        </a>
-      </div>
-      <ul class="navbar_list">
-        <li>
-          <a href="#purpose" class="navbar_item inter_medium">Importância</a>
-        </li>
-        <li><a class="navbar_item inter_medium" href="#steps">Etapas</a></li>
-        <li>
-          <a class="navbar_item inter_medium" href="#faq"
-            >Perguntas Frequentes</a
-          >
-        </li>
-        <li>
-          <a class="navbar_item inter_medium" href="#technical_manager"
-            >Responsável Técnico</a
-          >
-        </li>
-      </ul>
+          <a href="./index.html" class="company_link">
+            <span class="icon-company"></span>
+            <p class="hedvig_letters_serif_regular">Triplo Engenharia</p>
+          </a>
+        </div>
+        <ul class="navbar_list">
+          <li>
+            <a href="#purpose" class="navbar_item inter_medium">Importância</a>
+          </li>
+          <li><a class="navbar_item inter_medium" href="#steps">Etapas</a></li>
+          <li>
+            <a class="navbar_item inter_medium" href="#faq"
+              >Perguntas Frequentes</a
+            >
+          </li>
+          <li>
+            <a class="navbar_item inter_medium" href="#technical_manager"
+              >Responsável Técnico</a
+            >
+          </li>
+        </ul>
       </div>
     </nav>
 
@@ -416,21 +416,6 @@
       </div>
     </footer>
 
-    <script>
-      function toggleFAQ(element) {
-        const faqItem = element.parentElement
-        const isActive = faqItem.classList.contains('active')
-
-        // Fecha todos os outros itens
-        document.querySelectorAll('.faq_item').forEach(item => {
-          item.classList.remove('active')
-        })
-
-        // Se não estava ativo, abre este item
-        if (!isActive) {
-          faqItem.classList.add('active')
-        }
-      }
-    </script>
+    <script src="./script.js"></script>
   </body>
 </html>
